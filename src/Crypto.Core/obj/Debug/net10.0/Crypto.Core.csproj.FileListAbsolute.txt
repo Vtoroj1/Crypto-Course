@@ -10,3 +10,15 @@
 /home/goida/Crypto-Kurs/src/Crypto.Core/obj/Debug/net10.0/refint/Crypto.Core.dll
 /home/goida/Crypto-Kurs/src/Crypto.Core/obj/Debug/net10.0/Crypto.Core.pdb
 /home/goida/Crypto-Kurs/src/Crypto.Core/obj/Debug/net10.0/ref/Crypto.Core.dll
+/home/goida/Crypto-Course/src/Crypto.Core/bin/Debug/net10.0/Crypto.Core.deps.json
+/home/goida/Crypto-Course/src/Crypto.Core/bin/Debug/net10.0/Crypto.Core.dll
+/home/goida/Crypto-Course/src/Crypto.Core/bin/Debug/net10.0/Crypto.Core.pdb
+/home/goida/Crypto-Course/src/Crypto.Core/obj/Debug/net10.0/Crypto.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/goida/Crypto-Course/src/Crypto.Core/obj/Debug/net10.0/Crypto.Core.AssemblyInfoInputs.cache
+/home/goida/Crypto-Course/src/Crypto.Core/obj/Debug/net10.0/Crypto.Core.AssemblyInfo.cs
+/home/goida/Crypto-Course/src/Crypto.Core/obj/Debug/net10.0/Crypto.Core.csproj.CoreCompileInputs.cache
+/home/goida/Crypto-Course/src/Crypto.Core/obj/Debug/net10.0/Crypto.Core.sourcelink.json
+/home/goida/Crypto-Course/src/Crypto.Core/obj/Debug/net10.0/Crypto.Core.dll
+/home/goida/Crypto-Course/src/Crypto.Core/obj/Debug/net10.0/refint/Crypto.Core.dll
+/home/goida/Crypto-Course/src/Crypto.Core/obj/Debug/net10.0/Crypto.Core.pdb
+/home/goida/Crypto-Course/src/Crypto.Core/obj/Debug/net10.0/ref/Crypto.Core.dll

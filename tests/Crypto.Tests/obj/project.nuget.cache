@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "nGOtj1dGF1A=",
+  "dgSpecHash": "SILeIYHBJYY=",
   "success": true,
-  "projectFilePath": "/home/goida/Crypto-Kurs/tests/Crypto.Tests/Crypto.Tests.csproj",
+  "projectFilePath": "/home/goida/Crypto-Course/tests/Crypto.Tests/Crypto.Tests.csproj",
   "expectedPackageFiles": [
     "/home/goida/.nuget/packages/microsoft.codecoverage/17.14.1/microsoft.codecoverage.17.14.1.nupkg.sha512",
     "/home/goida/.nuget/packages/microsoft.net.test.sdk/17.14.1/microsoft.net.test.sdk.17.14.1.nupkg.sha512",
