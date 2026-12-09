@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Crypto.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1e81b21baabef983058008d8153f748ddfaa3c6b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b805982fbb5f9cc0aac3c7e8ff538a3e0c30e91")]
 [assembly: System.Reflection.AssemblyProductAttribute("Crypto.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Crypto.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
