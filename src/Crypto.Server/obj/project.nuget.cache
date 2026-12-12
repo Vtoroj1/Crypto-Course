@@ -1,8 +1,15 @@
 {
   "version": 2,
-  "dgSpecHash": "CJkZVQwdz4Q=",
+  "dgSpecHash": "9FylenHE5oM=",
   "success": true,
   "projectFilePath": "/home/goida/Crypto-Course/src/Crypto.Server/Crypto.Server.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/home/goida/.nuget/packages/microsoft.data.sqlite/10.0.16/microsoft.data.sqlite.10.0.16.nupkg.sha512",
+    "/home/goida/.nuget/packages/microsoft.data.sqlite.core/10.0.16/microsoft.data.sqlite.core.10.0.16.nupkg.sha512",
+    "/home/goida/.nuget/packages/sqlitepclraw.bundle_e_sqlite3/2.1.14/sqlitepclraw.bundle_e_sqlite3.2.1.14.nupkg.sha512",
+    "/home/goida/.nuget/packages/sqlitepclraw.core/2.1.14/sqlitepclraw.core.2.1.14.nupkg.sha512",
+    "/home/goida/.nuget/packages/sqlitepclraw.lib.e_sqlite3/2.1.14/sqlitepclraw.lib.e_sqlite3.2.1.14.nupkg.sha512",
+    "/home/goida/.nuget/packages/sqlitepclraw.provider.e_sqlite3/2.1.14/sqlitepclraw.provider.e_sqlite3.2.1.14.nupkg.sha512"
+  ],
   "logs": []
 }
