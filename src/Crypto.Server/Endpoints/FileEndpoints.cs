@@ -22,13 +22,54 @@ public static class FileEndpoints
         CancellationToken cancellationToken)
     {
         Guid userId = context.GetAuthenticatedUserId();
-        IReadOnlyList<UserFileRecord> files = await database.GetFilesAsync(userId, cancellationToken);
+
+        IReadOnlyList<UserFileRecord> files =
+            await database.GetFilesAsync(userId, cancellationToken);
+
+        var existingFiles = new List<UserFileRecord>(files.Count);
+
+        foreach (UserFileRecord file in files)
+        {
+            cancellationToken.ThrowIfCancellationRequested();
+
+            string path = storage.GetAbsolutePath(file);
+
+            bool fileExists;
+
+            try
+            {
+                FileAttributes attributes = File.GetAttributes(path);
+
+                fileExists = (attributes & FileAttributes.Directory) == 0;
+            }
+            catch (FileNotFoundException)
+            {
+                fileExists = false;
+            }
+            catch (DirectoryNotFoundException)
+            {
+                fileExists = false;
+            }
+
+            if (!fileExists)
+            {
+                await database.DeleteFileRecordAsync(
+                    file.Id,
+                    userId,
+                    cancellationToken);
+
+                continue;
+            }
+
+            existingFiles.Add(file);
+        }
+
         string directory = storage.GetAbsoluteDataDirectory(userId);
 
         return Results.Ok(new
         {
             absoluteDataDirectory = directory,
-            files = files.Select(file => new
+            files = existingFiles.Select(file => new
             {
                 id = file.Id,
                 fileName = file.OriginalFileName,
@@ -131,7 +172,15 @@ public static class FileEndpoints
         }
         catch (Exception exception) when (exception is FileNotFoundException or DirectoryNotFoundException)
         {
-            return Results.NotFound(new { error = "Файл отсутствует в файловом хранилище." });
+            await database.DeleteFileRecordAsync(
+                fileId,
+                userId,
+                cancellationToken);
+
+            return Results.NotFound(new
+            {
+                error = "Файл отсутствует в файловом хранилище. Запись удалена."
+            });
         }
     }
 

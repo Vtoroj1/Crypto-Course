@@ -14,6 +14,36 @@ public static partial class FileCryptor
     private const int StreamingBlockSize = 16;
     private const int MaximumBufferSize = 4 * 1024 * 1024;
 
+    public static async Task<FileContainerMetadata> ReadMetadataAsync(
+        string containerPath,
+        CancellationToken cancellationToken = default)
+    {
+        ArgumentException.ThrowIfNullOrWhiteSpace(containerPath);
+
+        await using var input = new FileStream(
+            containerPath,
+            FileMode.Open,
+            FileAccess.Read,
+            FileShare.Read,
+            bufferSize: DefaultBufferSize,
+            options: FileOptions.Asynchronous | FileOptions.SequentialScan);
+
+        byte[] header = new byte[HeaderLength];
+
+        try
+        {
+            await input.ReadExactlyAsync(
+                header.AsMemory(),
+                cancellationToken).ConfigureAwait(false);
+
+            return ParseStreamingHeader(header, input.Length).Metadata;
+        }
+        finally
+        {
+            CryptographicOperations.ZeroMemory(header);
+        }
+    }
+
     private static async Task EncryptFileStreamingAsync(
         string inputPath,
         string outputPath,
