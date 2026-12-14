@@ -15,5 +15,8 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\src\Crypto.Core\Crypto.Core.csproj" />
+    <ProjectReference Include="..\..\src\Crypto.Server\Crypto.Server.csproj" />
+    <ProjectReference Include="..\..\src\Crypto.Client\Crypto.Client.csproj" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
   </ItemGroup>
 </Project>
